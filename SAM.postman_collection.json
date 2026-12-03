@@ -1,0 +1,385 @@
+{
+  "info": {
+    "_postman_id": "d7f66dbd-f3b7-42e4-8e9a-d67b67bc88f3",
+    "name": "SAM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51134040",
+    "_collection_link": "https://go.postman.co/collection/51134040-d7f66dbd-f3b7-42e4-8e9a-d67b67bc88f3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Create Student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"string\",\r\n  \"email\": \"user@example.com\",\r\n  \"phone\": \"6349760020\",\r\n  \"course\": \"string\",\r\n  \"year\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}students/",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Create Student",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"string\",\r\n  \"email\": \"user@example.com\",\r\n  \"phone\": \"6349760020\",\r\n  \"course\": \"string\",\r\n  \"year\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}students/",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:05:23 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "99"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"name\": \"string\",\n  \"email\": \"user@example.com\",\n  \"phone\": \"6349760020\",\n  \"course\": \"string\",\n  \"year\": 1,\n  \"id\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get all Students",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}students/",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get all Students",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}students/",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:06:55 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "101"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n  {\n    \"name\": \"string\",\n    \"email\": \"user@example.com\",\n    \"phone\": \"6349760020\",\n    \"course\": \"string\",\n    \"year\": 1,\n    \"id\": 1\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Get student by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}students/1",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get student by id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}students/1",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:07:32 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "99"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"name\": \"string\",\n  \"email\": \"user@example.com\",\n  \"phone\": \"6349760020\",\n  \"course\": \"string\",\n  \"year\": 1,\n  \"id\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Nirbhay\",\r\n  \"email\": \"user@example.com\",\r\n  \"phone\": \"6337680726\",\r\n  \"course\": \"string\",\r\n  \"year\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}students/1",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Update Student",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Nirbhay\",\r\n  \"email\": \"user@example.com\",\r\n  \"phone\": \"6337680726\",\r\n  \"course\": \"string\",\r\n  \"year\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}students/1",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:09:34 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "100"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"name\": \"Nirbhay\",\n  \"email\": \"user@example.com\",\n  \"phone\": \"6337680726\",\n  \"course\": \"string\",\n  \"year\": 1,\n  \"id\": 1\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete Students",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}students/1",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Delete Students",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}students/1",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                "1"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:10:05 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": ""
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}students/statistics",
+          "host": [
+            "{{baseUrl}}students"
+          ],
+          "path": [
+            "statistics"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}students/statistics",
+              "host": [
+                "{{baseUrl}}students"
+              ],
+              "path": [
+                "statistics"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "date",
+              "value": "Wed, 02 Dec 2026 13:16:12 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "86"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"total_students\": 2,\n  \"students_by_course\": {\n    \"string\": 2\n  },\n  \"students_by_year\": {\n    \"Year 1\": 2\n  }\n}"
+        }
+      ]
+    }
+  ]
+}
