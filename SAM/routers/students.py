@@ -13,7 +13,7 @@ router = APIRouter(
 )
 
 
-# 1. CREATE STUDENT
+
 @router.post(
     "/",
     response_model=StudentResponse,
@@ -35,7 +35,7 @@ def create_student(
         )
 
 
-# 2. GET ALL STUDENTS
+
 @router.get(
     "/",
     response_model=list[StudentResponse]
@@ -46,7 +46,7 @@ def get_all_students(
 
     return Operations.get_students(db)
 
-# 6. BONUS: STUDENT STATISTICS
+
 @router.get("/statistics")
 def student_statistics(
     db: Session = Depends(get_db)
@@ -55,7 +55,7 @@ def student_statistics(
     return Operations.get_statistics(db)
 
 
-# 3. GET STUDENT BY ID
+
 @router.get(
     "/{student_id}",
     response_model=StudentResponse
@@ -76,7 +76,7 @@ def get_student_by_id(
     return student
 
 
-# 4. UPDATE STUDENT
+
 @router.put(
     "/{student_id}",
     response_model=StudentResponse
@@ -109,7 +109,7 @@ def update_student(
         )
 
 
-# 5. DELETE STUDENT
+
 @router.delete(
     "/{student_id}",
     status_code=status.HTTP_204_NO_CONTENT
